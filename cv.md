@@ -41,10 +41,11 @@ Feb 2024 - Mar 2025
 
 Jun 2022 - present  
 <b class="highlight">Software Developer | Barkelona LLC | Boise, ID</b>
-* Leveraged prior knowledge of Python and object-oriented design principles to create an immersion-style game for Spanish learners
+* Leveraged prior knowledge of Python and object-oriented design principles to create a Comprehensible Input video game for Spanish learners
 * Evaluated several different technology stacks, before deciding to use Godot 3 with GDScript and the DialogueManager addon 
 * Used JavaScript, React, Tailwind CSS, Vite, Google Domains, AWS Amplify, Lambda, and Certificate Manager to create a [website](https://www.barkelona.com/) to market and distribute the game to schools
 * Launched Barkelona on [Steam](https://store.steampowered.com/app/2434300/Barkelona) and [Itch.io](https://hoodmentality.itch.io/barkelona)
+* Used Claude Code and Google TTS to record almost every line of NPC dialog
 
 May 2020 - Jun 2022  
 <b class="highlight">Computer Science Teacher | West Ada School District | Meridian, ID</b>
